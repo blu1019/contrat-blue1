@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contrat de Mandat — BLUE REAL ESTATE AGENCY</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Times New Roman',Times,serif;background:#e8e8e8;min-height:100vh;padding:20px 10px;color:#111}
+.page{background:#fff;max-width:720px;margin:0 auto;padding:32px 40px 28px;border:1px solid #bbb;box-shadow:0 2px 16px rgba(0,0,0,.12)}
+
+/* HEADER */
+.hdr{display:flex;align-items:center;gap:14px;padding-bottom:12px;border-bottom:3px double #111;margin-bottom:12px}
+.logo{width:52px;height:52px;background:#0d3b8c;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}
+.logo span{color:#fff;font-family:Arial,sans-serif;font-weight:900;line-height:1.2}
+.logo .a{font-size:12px;letter-spacing:.5px}
+.logo .b{font-size:6.5px;letter-spacing:.3px;opacity:.85}
+.logo .c{font-size:6.5px;letter-spacing:.3px;opacity:.85}
+.ainfo{flex:1}
+.ainfo h1{font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#0d3b8c;letter-spacing:.3px}
+.ainfo p{font-family:Arial,sans-serif;font-size:9px;color:#555;margin-top:2px;line-height:1.5}
+.ref-box{text-align:right;font-family:Arial,sans-serif;font-size:9px;color:#555;line-height:1.8}
+.ref-box strong{display:block;font-size:10px;color:#111;text-transform:uppercase;letter-spacing:.5px}
+.fi{border:none;border-bottom:1px solid #999;outline:none;background:transparent;font-family:Arial,sans-serif;font-size:9px;color:#111;padding:1px 2px}
+
+/* TITRE */
+.titre{text-align:center;margin:8px 0 10px;padding-bottom:8px;border-bottom:1.5px solid #111}
+.titre h2{font-family:Arial,sans-serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.titre p{font-size:9.5px;color:#555;margin-top:3px;font-style:italic}
+
+/* PARTIES */
+.parties-row{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #bbb;margin-bottom:10px}
+.partie{padding:8px 10px}
+.partie:first-child{border-right:1px solid #bbb}
+.partie-title{font-family:Arial,sans-serif;font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#555;margin-bottom:5px}
+.partie-line{font-size:10px;margin-bottom:3px;display:flex;align-items:baseline;gap:4px}
+.partie-line label{font-family:Arial,sans-serif;font-size:8px;color:#555;white-space:nowrap;min-width:32px}
+.partie-line input{border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-family:'Times New Roman',serif;font-size:10px;color:#111;flex:1;padding:1px 2px;min-width:0}
+.partie-line input:focus{border-bottom-color:#0d3b8c}
+
+/* OBJET */
+.objet-box{border:1px solid #bbb;padding:8px 10px;margin-bottom:10px}
+.sec-title{font-family:Arial,sans-serif;font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#0d3b8c;margin-bottom:6px;border-bottom:1px solid #ddd;padding-bottom:3px}
+.obj-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+.fl{display:flex;align-items:baseline;gap:4px;margin-bottom:4px}
+.fl label{font-family:Arial,sans-serif;font-size:8px;color:#555;white-space:nowrap}
+.fl input,.fl select,.fl textarea{border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-family:'Times New Roman',serif;font-size:10px;color:#111;flex:1;padding:1px 2px;min-width:0}
+.fl input:focus,.fl select:focus{border-bottom-color:#0d3b8c}
+.fl select{cursor:pointer}
+.span2{grid-column:span 2}
+
+/* CHECKS */
+.chk-row{display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:6px}
+.chk-row label{font-family:Arial,sans-serif;font-size:9.5px;display:flex;align-items:center;gap:4px;cursor:pointer}
+.chk-row input[type=checkbox]{width:11px;height:11px;accent-color:#0d3b8c;cursor:pointer}
+
+/* COMMISSION */
+table.ct{width:100%;border-collapse:collapse;font-size:9.5px;margin-top:4px}
+table.ct th{font-family:Arial,sans-serif;font-size:8px;text-transform:uppercase;letter-spacing:.3px;background:#ebebeb;padding:4px 8px;border:1px solid #bbb;text-align:left}
+table.ct td{padding:4px 8px;border:1px solid #ddd;font-family:'Times New Roman',serif}
+table.ct tr:nth-child(even) td{background:#fafafa}
+table.ct .c{text-align:center;font-weight:bold}
+
+/* CONDITIONS */
+.cond-box{border:1px solid #bbb;padding:8px 10px;margin-bottom:10px}
+.cond-box ol{padding-left:14px}
+.cond-box li{font-size:9px;line-height:1.55;margin-bottom:3px;font-family:Arial,sans-serif}
+.cond-box li strong{font-family:Arial,sans-serif}
+
+/* SIGNATURES */
+.sig-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}
+.sig-box{border:1px solid #bbb}
+.sig-hdr{font-family:Arial,sans-serif;font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;background:#ebebeb;padding:4px 8px;text-align:center;border-bottom:1px solid #bbb}
+.sig-body{padding:8px}
+.sig-meta{font-family:Arial,sans-serif;font-size:9px;color:#555;margin-bottom:4px}
+.sig-meta strong{color:#111}
+.sig-date-row{font-family:Arial,sans-serif;font-size:9px;margin-bottom:6px}
+.sig-date-row input{border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-size:9px;font-family:Arial;color:#111;width:110px}
+canvas.sc{border:1px dashed #bbb;display:block;width:100%;height:64px;background:#fafafa;cursor:crosshair;touch-action:none}
+.sig-hint{font-family:Arial,sans-serif;font-size:7.5px;color:#aaa;margin-top:2px}
+.clr{font-family:Arial,sans-serif;font-size:7.5px;background:#fff;border:1px solid #ccc;padding:1px 6px;cursor:pointer;color:#666;border-radius:2px;margin-top:3px}
+.clr:hover{background:#f0f0f0}
+
+/* NOTE */
+.note{font-family:Arial,sans-serif;font-size:8px;font-style:italic;color:#777;text-align:center;border-top:1px solid #ddd;padding-top:8px;line-height:1.5}
+
+/* ACTIONS */
+.actions{display:flex;gap:8px;justify-content:center;margin:14px 0 0;flex-wrap:wrap}
+.btn{font-family:Arial,sans-serif;font-size:11px;font-weight:700;padding:9px 20px;border:none;cursor:pointer;border-radius:2px;transition:opacity .15s;letter-spacing:.2px}
+.btn:hover{opacity:.85}
+.btn-v{background:#0d3b8c;color:#fff}
+.btn-p{background:#444;color:#fff}
+.btn-r{background:#fff;color:#444;border:1.5px solid #aaa}
+.ok{display:none;text-align:center;padding:10px;background:#e8f5e9;border:1px solid #a5d6a7;margin-top:10px;font-family:Arial,sans-serif;font-size:11px;color:#1b5e20;border-radius:2px}
+
+@media print{
+  body{background:#fff;padding:0}
+  .page{box-shadow:none;border:none;padding:16px 24px}
+  .actions,.ok{display:none!important}
+  canvas.sc{border:1px solid #bbb}
+  .clr{display:none}
+}
+@media(max-width:600px){
+  .page{padding:20px 18px}
+  .hdr{flex-wrap:wrap}
+  .ref-box{text-align:left;width:100%}
+  .parties-row,.obj-grid,.sig-row{grid-template-columns:1fr}
+  .partie:first-child{border-right:none;border-bottom:1px solid #bbb}
+  .span2{grid-column:span 1}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="logo">
+      <span class="a">BLUE</span>
+      <span class="b">REAL ESTATE</span>
+      <span class="c">AGENCY</span>
+    </div>
+    <div class="ainfo">
+      <h1>BLUE REAL ESTATE AGENCY</h1>
+      <p>Agence Immobilière Professionnelle — République d'Haïti</p>
+      <p>Tél : +509 4 842 8331 / +509 4 282 3137 &nbsp;|&nbsp; bluerealestateagency@gmail.com</p>
+      <p>Représentant : <strong>Vladimir ANTOINE</strong> — Courtier Immobilier</p>
+    </div>
+    <div class="ref-box">
+      <strong>Contrat de Mandat</strong>
+      N° <input class="fi" id="ref" style="width:72px" placeholder="BREA-____">
+      <br>Date :&nbsp;<input class="fi" type="date" id="ddate" style="width:100px">
+    </div>
+  </div>
+
+  <!-- TITRE -->
+  <div class="titre">
+    <h2>Contrat de Mandat de Recherche Immobilière</h2>
+    <p>Conclu entre l'Agence et l'Acheteur/Locataire — Marché immobilier de la République d'Haïti</p>
+  </div>
+
+  <!-- PARTIES -->
+  <div class="parties-row">
+    <div class="partie">
+      <div class="partie-title">Le Mandataire</div>
+      <div class="partie-line"><label>Agence</label><span style="font-size:10px;font-family:'Times New Roman',serif;">BLUE REAL ESTATE AGENCY</span></div>
+      <div class="partie-line"><label>Agent</label><span style="font-size:10px;font-family:'Times New Roman',serif;">Vladimir ANTOINE</span></div>
+      <div class="partie-line"><label>Tél</label><span style="font-size:10px;font-family:'Times New Roman',serif;">+509 4 842 8331</span></div>
+    </div>
+    <div class="partie">
+      <div class="partie-title">Le Mandant (Client)</div>
+      <div class="partie-line"><label>Nom</label><input type="text" id="cnom" placeholder="________________________"></div>
+      <div class="partie-line"><label>Tél</label><input type="tel" id="ctel" placeholder="________________________"></div>
+      <div class="partie-line"><label>Email</label><input type="email" id="cemail" placeholder="________________________"></div>
+      <div class="partie-line"><label>CIN/NIF</label><input type="text" id="ccin" placeholder="________________________"></div>
+    </div>
+  </div>
+
+  <!-- OBJET DU MANDAT -->
+  <div class="objet-box">
+    <div class="sec-title">Article 1 — Objet du Mandat</div>
+    <div style="font-family:Arial,sans-serif;font-size:8.5px;color:#444;margin-bottom:6px">Le mandant confie à l'agence la mission de rechercher et de présenter des biens correspondant aux critères suivants :</div>
+    <div class="chk-row">
+      <label><input type="checkbox"> Achat — Maison</label>
+      <label><input type="checkbox"> Achat — Appartement</label>
+      <label><input type="checkbox"> Achat — Terrain</label>
+      <label><input type="checkbox"> Location — Maison</label>
+      <label><input type="checkbox"> Location — Appartement</label>
+      <label><input type="checkbox"> Local commercial</label>
+    </div>
+    <div class="obj-grid">
+      <div class="fl"><label>Zone / Quartier</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl"><label>Budget (USD)</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl"><label>Superficie min.</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl"><label>Nbre de chambres</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl span2"><label>Critères particuliers</label><input type="text" placeholder="_______________________________________________"></div>
+    </div>
+  </div>
+
+  <!-- COMMISSION -->
+  <div class="objet-box">
+    <div class="sec-title">Article 2 — Rémunération de l'Agence</div>
+    <table class="ct">
+      <thead>
+        <tr>
+          <th>Nature de la transaction</th>
+          <th>Condition</th>
+          <th>Commission due à l'agence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Location</td>
+          <td>Bail de 1 à 6 mois</td>
+          <td class="c">½ mois de loyer</td>
+        </tr>
+        <tr>
+          <td>Location</td>
+          <td>Bail de plus de 6 mois</td>
+          <td class="c">1 mois de loyer</td>
+        </tr>
+        <tr>
+          <td><strong>Vente</strong></td>
+          <td>Montant total de la transaction</td>
+          <td class="c"><strong>5 %</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="font-family:Arial,sans-serif;font-size:8px;color:#666;margin-top:5px;font-style:italic">La commission est exigible à la signature de l'acte définitif ou de la convention de location.</div>
+  </div>
+
+  <!-- CONDITIONS -->
+  <div class="cond-box">
+    <div class="sec-title">Article 3 — Engagements des Parties</div>
+    <ol>
+      <li>Le mandant autorise <strong>BLUE REAL ESTATE AGENCY</strong> à rechercher, présenter et négocier tout bien immobilier en son nom, conformément aux critères définis à l'Article 1.</li>
+      <li>Toute transaction portant sur un bien présenté par l'agence doit obligatoirement être conclue par son intermédiaire. Le mandant s'engage à ne pas traiter directement avec un propriétaire présenté par l'agence, <strong>sous peine de paiement intégral de la commission due</strong>.</li>
+      <li>Le mandant s'engage à informer l'agence de toute offre ou contact reçu concernant un bien présenté, et à régler la commission prévue dès la conclusion de la transaction.</li>
+      <li>Le présent contrat est conclu pour une <strong>durée indéterminée</strong>. Il demeure en vigueur tant que le mandant n'a pas conclu de transaction sur l'ensemble des biens qui lui ont été présentés par l'agence. <strong>Aucun délai d'expiration ne peut être opposé à l'agence</strong> : si le mandant acquiert ou loue, à quelque moment que ce soit, un bien présenté par BLUE REAL ESTATE AGENCY, la commission demeure intégralement due, même plusieurs années après la première visite.</li>
+      <li>Tout litige relatif au présent contrat sera soumis à la juridiction compétente de Port-au-Prince, conformément au droit de la République d'Haïti.</li>
+    </ol>
+  </div>
+
+  <!-- SIGNATURES -->
+  <div class="sig-row">
+    <div class="sig-box">
+      <div class="sig-hdr">Le Mandant (Lu et approuvé)</div>
+      <div class="sig-body">
+        <div class="sig-meta">Nom : <strong id="disp-nom">________________________</strong></div>
+        <div class="sig-date-row">Port-au-Prince, le&nbsp;<input type="date" id="sdate1"></div>
+        <canvas class="sc" id="c1" width="280" height="64"></canvas>
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="sig-hint">Signez avec le doigt ou la souris</div>
+          <button class="clr" onclick="clr('c1')">Effacer</button>
+        </div>
+      </div>
+    </div>
+    <div class="sig-box">
+      <div class="sig-hdr">BLUE REAL ESTATE AGENCY</div>
+      <div class="sig-body">
+        <div class="sig-meta"><strong>Vladimir ANTOINE</strong> — Courtier Immobilier</div>
+        <div class="sig-date-row">Date :&nbsp;<input type="date" id="sdate2"></div>
+        <canvas class="sc" id="c2" width="280" height="64"></canvas>
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="sig-hint">Signez avec le doigt ou la souris</div>
+          <button class="clr" onclick="clr('c2')">Effacer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTE LEGALE -->
+  <div class="note">
+    Le présent contrat, signé par les deux parties, constitue un engagement juridique entre le mandant et BLUE REAL ESTATE AGENCY.<br>
+    Il fait foi de preuve en cas de litige et est régi par le droit de la République d'Haïti. — © BLUE REAL ESTATE AGENCY 2025
+  </div>
+
+  <!-- ACTIONS -->
+  <div class="actions">
+    <button class="btn btn-v" onclick="valider()">✓ Valider &amp; Enregistrer</button>
+    <button class="btn btn-p" onclick="window.print()">⎙ Imprimer / PDF</button>
+    <button class="btn btn-r" onclick="reinit()">✕ Réinitialiser</button>
+  </div>
+  <div class="ok" id="ok">✓ Contrat validé. Vous pouvez imprimer ou enregistrer en PDF.</div>
+
+</div>
+
+<script>
+var today = new Date().toISOString().split('T')[0];
+document.getElementById('ddate').value = today;
+document.getElementById('sdate1').value = today;
+document.getElementById('sdate2').value = today;
+
+// Sync nom client
+document.getElementById('cnom').addEventListener('input', function(){
+  document.getElementById('disp-nom').textContent = this.value || '________________________';
+});
+
+// Canvas
+function initC(id){
+  var cv = document.getElementById(id);
+  var ctx = cv.getContext('2d');
+  var draw = false;
+  var lx = 0, ly = 0;
+
+  function pos(e){
+    var r = cv.getBoundingClientRect();
+    var sx = cv.width / r.width;
+    var sy = cv.height / r.height;
+    if(e.touches) return { x:(e.touches[0].clientX-r.left)*sx, y:(e.touches[0].clientY-r.top)*sy };
+    return { x:(e.clientX-r.left)*sx, y:(e.clientY-r.top)*sy };
+  }
+
+  cv.addEventListener('mousedown', function(e){ draw=true; var p=pos(e); lx=p.x; ly=p.y; });
+  cv.addEventListener('touchstart', function(e){ e.preventDefault(); draw=true; var p=pos(e); lx=p.x; ly=p.y; }, {passive:false});
+
+  function move(e){
+    if(!draw) return;
+    e.preventDefault();
+    var p = pos(e);
+    ctx.beginPath();
+    ctx.moveTo(lx, ly);
+    ctx.lineTo(p.x, p.y);
+    ctx.strokeStyle = '#111';
+    ctx.lineWidth = 1.8;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.stroke();
+    lx = p.x; ly = p.y;
+  }
+
+  cv.addEventListener('mousemove', move);
+  cv.addEventListener('touchmove', move, {passive:false});
+  cv.addEventListener('mouseup', function(){ draw=false; });
+  cv.addEventListener('mouseleave', function(){ draw=false; });
+  cv.addEventListener('touchend', function(){ draw=false; });
+}
+
+function clr(id){
+  var cv = document.getElementById(id);
+  cv.getContext('2d').clearRect(0,0,cv.width,cv.height);
+}
+
+function isEmpty(id){
+  var d = document.getElementById(id).getContext('2d').getImageData(0,0,280,64).data;
+  for(var i=3;i<d.length;i+=4){ if(d[i]>0) return false; }
+  return true;
+}
+
+initC('c1');
+initC('c2');
+
+function valider(){
+  var nom = document.getElementById('cnom').value.trim();
+  if(!nom){ alert('Veuillez saisir le nom du client.'); document.getElementById('cnom').focus(); return; }
+  if(isEmpty('c1') || isEmpty('c2')){ alert('Les deux signatures sont requises pour valider le contrat.'); return; }
+  var ok = document.getElementById('ok');
+  ok.style.display = 'block';
+  setTimeout(function(){ ok.style.display='none'; }, 5000);
+}
+
+function ajouterBien(){
+  var tbody = document.getElementById('biens-tbody');
+  var tr = document.createElement('tr');
+  tr.innerHTML = '<td><input type="date" style="border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-size:9px;font-family:Arial;width:100%;color:#111"></td><td><input type="text" placeholder="Adresse complete" style="border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-size:9px;width:100%;color:#111"></td><td><input type="text" placeholder="Nom / Ref." style="border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-size:9px;width:100%;color:#111"></td>';
+  tbody.appendChild(tr);
+}
+
+function reinit(){
+  if(!confirm('Réinitialiser le formulaire ?')) return;
+  document.querySelectorAll('input[type=text],input[type=email],input[type=tel]').forEach(function(e){ e.value=''; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(e){ e.checked=false; });
+  clr('c1'); clr('c2');
+  document.getElementById('disp-nom').textContent = '________________________';
+  document.getElementById('ddate').value = today;
+  document.getElementById('sdate1').value = today;
+  document.getElementById('sdate2').value = today;
+  document.getElementById('ok').style.display = 'none';
+}
+</script>
+</body>
+</html>
