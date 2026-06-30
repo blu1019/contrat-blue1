@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contrat de Courtage Non Exclusif — BLUE REAL ESTATE AGENCY</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Times New Roman',Times,serif;background:#e8e8e8;min-height:100vh;padding:20px 10px;color:#111}
+.page{background:#fff;max-width:760px;margin:0 auto;padding:34px 44px 30px;border:1px solid #bbb;box-shadow:0 2px 16px rgba(0,0,0,.12)}
+
+/* HEADER */
+.hdr{display:flex;align-items:center;gap:14px;padding-bottom:12px;border-bottom:3px double #111;margin-bottom:12px}
+.logo{width:54px;height:54px;background:#0d3b8c;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}
+.logo span{color:#fff;font-family:Arial,sans-serif;font-weight:900;line-height:1.2}
+.logo .a{font-size:12px;letter-spacing:.5px}
+.logo .b{font-size:6.5px;letter-spacing:.3px;opacity:.85}
+.logo .c{font-size:6.5px;letter-spacing:.3px;opacity:.85}
+.ainfo{flex:1}
+.ainfo h1{font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#0d3b8c;letter-spacing:.3px}
+.ainfo p{font-family:Arial,sans-serif;font-size:9px;color:#555;margin-top:2px;line-height:1.5}
+.ref-box{text-align:right;font-family:Arial,sans-serif;font-size:9px;color:#555;line-height:1.8}
+.ref-box strong{display:block;font-size:10px;color:#111;text-transform:uppercase;letter-spacing:.5px}
+.fi{border:none;border-bottom:1px solid #999;outline:none;background:transparent;font-family:Arial,sans-serif;font-size:9px;color:#111;padding:1px 2px}
+
+/* TITRE */
+.titre{text-align:center;margin:8px 0 10px;padding-bottom:8px;border-bottom:1.5px solid #111}
+.titre h2{font-family:Arial,sans-serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.titre .sub{font-size:9.5px;color:#555;margin-top:3px;font-style:italic}
+.titre .badge{display:inline-block;margin-top:5px;background:#0d3b8c;color:#fff;font-family:Arial,sans-serif;font-size:8px;font-weight:700;letter-spacing:1.2px;padding:3px 12px;border-radius:2px}
+
+/* PARTIES */
+.parties-row{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #bbb;margin-bottom:10px}
+.partie{padding:9px 11px}
+.partie:first-child{border-right:1px solid #bbb}
+.partie-title{font-family:Arial,sans-serif;font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#555;margin-bottom:5px}
+.partie-line{font-size:10px;margin-bottom:3px;display:flex;align-items:baseline;gap:4px}
+.partie-line label{font-family:Arial,sans-serif;font-size:8px;color:#555;white-space:nowrap;min-width:32px}
+.partie-line input{border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-family:'Times New Roman',serif;font-size:10px;color:#111;flex:1;padding:1px 2px;min-width:0}
+.partie-line input:focus{border-bottom-color:#0d3b8c}
+
+/* SECTIONS */
+.art{border:1px solid #bbb;padding:9px 11px;margin-bottom:9px}
+.sec-title{font-family:Arial,sans-serif;font-size:8.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#0d3b8c;margin-bottom:7px;border-bottom:1px solid #e0e0e0;padding-bottom:3px}
+.art p,.art li{font-family:Arial,sans-serif;font-size:8.5px;line-height:1.6;color:#222}
+.art ol,.art ul{padding-left:15px;margin-top:4px}
+.art li{margin-bottom:3px}
+.art .indent{padding-left:12px;margin-top:3px;margin-bottom:3px}
+
+/* OBJET GRILLE */
+.obj-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+.fl{display:flex;align-items:baseline;gap:4px;margin-bottom:4px}
+.fl label{font-family:Arial,sans-serif;font-size:8px;color:#555;white-space:nowrap}
+.fl input,.fl select{border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-family:'Times New Roman',serif;font-size:10px;color:#111;flex:1;padding:1px 2px;min-width:0}
+.fl input:focus,.fl select:focus{border-bottom-color:#0d3b8c}
+.span2{grid-column:span 2}
+.chk-row{display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:7px}
+.chk-row label{font-family:Arial,sans-serif;font-size:9px;display:flex;align-items:center;gap:4px;cursor:pointer}
+.chk-row input[type=checkbox]{width:11px;height:11px;accent-color:#0d3b8c;cursor:pointer}
+
+/* TABLE COMMISSION */
+table.ct{width:100%;border-collapse:collapse;font-size:9px;margin-top:5px}
+table.ct th{font-family:Arial,sans-serif;font-size:7.5px;text-transform:uppercase;letter-spacing:.3px;background:#ebebeb;padding:4px 8px;border:1px solid #bbb;text-align:left}
+table.ct td{padding:4px 8px;border:1px solid #ddd;font-family:Arial,sans-serif;font-size:8.5px}
+table.ct tr:nth-child(even) td{background:#fafafa}
+table.ct .c{text-align:center;font-weight:bold}
+
+/* CLAUSE NON-CONTOURNEMENT */
+.nc-box{border:2px solid #0d3b8c;padding:10px 12px;margin-bottom:9px;background:#f7f9ff}
+.nc-title{font-family:Arial,sans-serif;font-size:8.5px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#0d3b8c;margin-bottom:7px;border-bottom:1.5px solid #0d3b8c;padding-bottom:3px}
+.nc-box p,.nc-box li{font-family:Arial,sans-serif;font-size:8.5px;line-height:1.65;color:#111}
+.nc-box ol,.nc-box ul{padding-left:15px;margin-top:4px}
+.nc-box li{margin-bottom:3px}
+.nc-warn{background:#fff3cd;border:1px solid #e0a800;padding:5px 9px;margin-top:7px;font-family:Arial,sans-serif;font-size:8px;color:#5a3e00;line-height:1.55;font-style:italic}
+
+/* SIGNATURES */
+.sig-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}
+.sig-box{border:1px solid #bbb}
+.sig-hdr{font-family:Arial,sans-serif;font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;background:#ebebeb;padding:4px 8px;text-align:center;border-bottom:1px solid #bbb}
+.sig-body{padding:8px}
+.sig-meta{font-family:Arial,sans-serif;font-size:9px;color:#555;margin-bottom:4px}
+.sig-meta strong{color:#111}
+.sig-date-row{font-family:Arial,sans-serif;font-size:9px;margin-bottom:6px}
+.sig-date-row input{border:none;border-bottom:1px solid #bbb;outline:none;background:transparent;font-size:9px;font-family:Arial;color:#111;width:110px}
+canvas.sc{border:1px dashed #bbb;display:block;width:100%;height:64px;background:#fafafa;cursor:crosshair;touch-action:none}
+.sig-hint{font-family:Arial,sans-serif;font-size:7.5px;color:#aaa;margin-top:2px}
+.clr{font-family:Arial,sans-serif;font-size:7.5px;background:#fff;border:1px solid #ccc;padding:1px 6px;cursor:pointer;color:#666;border-radius:2px;margin-top:3px}
+.clr:hover{background:#f0f0f0}
+
+/* NOTE */
+.note{font-family:Arial,sans-serif;font-size:8px;font-style:italic;color:#777;text-align:center;border-top:1px solid #ddd;padding-top:8px;line-height:1.6}
+
+/* ACTIONS */
+.actions{display:flex;gap:8px;justify-content:center;margin:14px 0 0;flex-wrap:wrap}
+.btn{font-family:Arial,sans-serif;font-size:11px;font-weight:700;padding:9px 20px;border:none;cursor:pointer;border-radius:2px;transition:opacity .15s;letter-spacing:.2px}
+.btn:hover{opacity:.85}
+.btn-v{background:#0d3b8c;color:#fff}
+.btn-p{background:#444;color:#fff}
+.btn-r{background:#fff;color:#444;border:1.5px solid #aaa}
+.ok{display:none;text-align:center;padding:10px;background:#e8f5e9;border:1px solid #a5d6a7;margin-top:10px;font-family:Arial,sans-serif;font-size:11px;color:#1b5e20;border-radius:2px}
+
+@media print{
+  body{background:#fff;padding:0}
+  .page{box-shadow:none;border:none;padding:16px 24px}
+  .actions,.ok{display:none!important}
+  canvas.sc{border:1px solid #bbb}
+  .clr{display:none}
+  .nc-box{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media(max-width:600px){
+  .page{padding:20px 16px}
+  .hdr{flex-wrap:wrap}
+  .ref-box{text-align:left;width:100%}
+  .parties-row,.obj-grid,.sig-row{grid-template-columns:1fr}
+  .partie:first-child{border-right:none;border-bottom:1px solid #bbb}
+  .span2{grid-column:span 1}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="logo">
+      <span class="a">BLUE</span>
+      <span class="b">REAL ESTATE</span>
+      <span class="c">AGENCY</span>
+    </div>
+    <div class="ainfo">
+      <h1>BLUE REAL ESTATE AGENCY</h1>
+      <p>Agence Immobilière Professionnelle — République d'Haïti</p>
+      <p>Tél : +509 4 842 8331 / +509 4 282 3137 &nbsp;|&nbsp; bluerealestateagency@gmail.com</p>
+      <p>Représentant : <strong>Vladimir ANTOINE</strong> — Courtier Immobilier</p>
+    </div>
+    <div class="ref-box">
+      <strong>Contrat de Courtage</strong>
+      N° <input class="fi" id="ref" style="width:72px" placeholder="BREA-____">
+      <br>Date :&nbsp;<input class="fi" type="date" id="ddate" style="width:100px">
+    </div>
+  </div>
+
+  <!-- TITRE -->
+  <div class="titre">
+    <h2>Contrat de Courtage Immobilier Non Exclusif</h2>
+    <p class="sub">Mandat de Recherche — Acheteur / Locataire — République d'Haïti</p>
+    <span class="badge">Mandat Non Exclusif</span>
+  </div>
+
+  <!-- PARTIES -->
+  <div class="parties-row">
+    <div class="partie">
+      <div class="partie-title">Le Courtier Mandataire</div>
+      <div class="partie-line"><label>Agence</label><span style="font-size:10px;font-family:'Times New Roman',serif;">BLUE REAL ESTATE AGENCY</span></div>
+      <div class="partie-line"><label>Agent</label><span style="font-size:10px;font-family:'Times New Roman',serif;">Vladimir ANTOINE</span></div>
+      <div class="partie-line"><label>Tél</label><span style="font-size:10px;font-family:'Times New Roman',serif;">+509 4 842 8331 / +509 4 282 3137</span></div>
+      <div class="partie-line"><label>Email</label><span style="font-size:10px;font-family:'Times New Roman',serif;">bluerealestateagency@gmail.com</span></div>
+    </div>
+    <div class="partie">
+      <div class="partie-title">Le Mandant (Client)</div>
+      <div class="partie-line"><label>Nom</label><input type="text" id="cnom" placeholder="________________________"></div>
+      <div class="partie-line"><label>Tél</label><input type="tel" id="ctel" placeholder="________________________"></div>
+      <div class="partie-line"><label>Email</label><input type="email" id="cemail" placeholder="________________________"></div>
+      <div class="partie-line"><label>CIN/NIF</label><input type="text" id="ccin" placeholder="________________________"></div>
+    </div>
+  </div>
+
+  <!-- ART 1 — NATURE DU MANDAT -->
+  <div class="art">
+    <div class="sec-title">Article 1 — Nature et Portée du Mandat</div>
+    <p>Le présent contrat est un <strong>contrat de courtage immobilier non exclusif</strong> (ci-après « le Mandat »). Par ce Mandat, le Mandant confie à <strong>BLUE REAL ESTATE AGENCY</strong> (ci-après « l'Agence ») la mission de rechercher, d'identifier, de présenter et de négocier des biens immobiliers correspondant aux critères définis à l'Article 2.</p>
+    <p style="margin-top:6px"><strong>1.1 — Liberté générale du Mandant</strong></p>
+    <p>Dans le cadre du présent Mandat non exclusif, le Mandant conserve la pleine liberté :</p>
+    <ul>
+      <li>de faire appel simultanément à d'autres agences immobilières ou courtiers ;</li>
+      <li>de rechercher lui-même des biens immobiliers par ses propres moyens ;</li>
+      <li>de visiter tout bien immobilier par l'intermédiaire d'autres agents.</li>
+    </ul>
+    <p style="margin-top:6px"><strong>1.2 — Protection contractuelle par bien présenté</strong></p>
+    <p>Nonobstant la liberté générale visée à l'Article 1.1, la liberté du Mandant <strong>ne s'applique en aucun cas</strong> aux biens immobiliers qui lui auront été <strong>présentés, communiqués, recommandés, soumis, visités ou négociés</strong> par l'Agence, que cette présentation ait eu lieu en personne, par téléphone, par message électronique, par voie numérique, par photographie, par vidéo ou par tout autre moyen de communication.</p>
+    <p style="margin-top:5px">Pour chacun de ces biens, l'Agence bénéficie d'une <strong>protection contractuelle individuelle et exclusive</strong>, dont les modalités sont définies aux Articles 4 et 5 du présent contrat.</p>
+  </div>
+
+  <!-- ART 2 — OBJET -->
+  <div class="art">
+    <div class="sec-title">Article 2 — Objet de la Recherche</div>
+    <p style="font-size:8px;color:#444;margin-bottom:6px">Le Mandant confie à l'Agence la mission de rechercher des biens répondant aux critères suivants :</p>
+    <div class="chk-row">
+      <label><input type="checkbox"> Achat — Maison</label>
+      <label><input type="checkbox"> Achat — Appartement</label>
+      <label><input type="checkbox"> Achat — Terrain</label>
+      <label><input type="checkbox"> Location — Maison</label>
+      <label><input type="checkbox"> Location — Appartement</label>
+      <label><input type="checkbox"> Local commercial</label>
+    </div>
+    <div class="obj-grid">
+      <div class="fl"><label>Zone / Quartier</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl"><label>Budget max. (USD)</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl"><label>Superficie min.</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl"><label>Nbre de chambres</label><input type="text" placeholder="_______________________"></div>
+      <div class="fl span2"><label>Critères particuliers</label><input type="text" placeholder="_______________________________________________"></div>
+    </div>
+  </div>
+
+  <!-- ART 3 — DURÉE -->
+  <div class="art">
+    <div class="sec-title">Article 3 — Durée du Mandat</div>
+    <p>Le présent Mandat est conclu pour une durée de <strong>90 (quatre-vingt-dix) jours</strong> à compter de la date de signature, renouvelable par accord écrit entre les parties. À l'expiration du Mandat, la protection contractuelle prévue aux Articles 4 et 5 demeure pleinement applicable pour tout bien ayant été présenté par l'Agence durant la période d'exécution du Mandat, et ce pendant une période supplémentaire de <strong>24 (vingt-quatre) mois</strong> à compter de ladite expiration.</p>
+  </div>
+
+  <!-- ART 4 — COMMISSION -->
+  <div class="art">
+    <div class="sec-title">Article 4 — Rémunération de l'Agence</div>
+    <p style="margin-bottom:5px">En contrepartie des services rendus, une commission est due à l'Agence selon les modalités suivantes :</p>
+    <table class="ct">
+      <thead>
+        <tr>
+          <th>Nature de la transaction</th>
+          <th>Condition</th>
+          <th>Commission due à l'Agence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Location</td>
+          <td>Bail de 1 à 6 mois</td>
+          <td class="c">½ mois de loyer</td>
+        </tr>
+        <tr>
+          <td>Location</td>
+          <td>Bail de plus de 6 mois</td>
+          <td class="c">1 mois de loyer</td>
+        </tr>
+        <tr>
+          <td>Renouvellement de bail</td>
+          <td>Tout renouvellement sur bien présenté</td>
+          <td class="c">½ mois de loyer</td>
+        </tr>
+        <tr>
+          <td><strong>Vente / Promesse de vente</strong></td>
+          <td>Montant total de la transaction</td>
+          <td class="c"><strong>5 %</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:5px;font-size:8px;color:#555;font-style:italic">La commission est exigible et immédiatement due à la signature de tout acte, convention, promesse ou accord portant sur le bien, quelle qu'en soit la forme. Elle est due intégralement même si la transaction est ultérieurement remise en cause par le fait exclusif du Mandant.</p>
+  </div>
+
+  <!-- ART 5 — CLAUSE DE NON-CONTOURNEMENT -->
+  <div class="nc-box">
+    <div class="nc-title">Article 5 — Clause de Non-Contournement et de Protection Commerciale</div>
+
+    <p><strong>5.1 — Principe général</strong></p>
+    <p style="margin-top:3px">Le Mandant reconnaît que l'Agence investit des ressources commerciales significatives — temps, capital relationnel, informations confidentielles, analyses de marché, efforts de prospection et d'intermédiation — pour identifier et lui présenter des biens immobiliers. En contrepartie de ces investissements, le Mandant s'engage irrévocablement à ne pas contourner, directement ou indirectement, l'Agence pour toute transaction portant sur un bien qui lui aura été présenté par celle-ci.</p>
+
+    <p style="margin-top:7px"><strong>5.2 — Définition de la présentation</strong></p>
+    <p style="margin-top:3px">Constitue une <em>présentation</em>, au sens du présent article, tout acte par lequel l'Agence porte à la connaissance du Mandant l'existence, la localisation, les caractéristiques, le prix, les coordonnées du propriétaire ou tout autre élément permettant d'identifier un bien immobilier spécifique. La preuve de cette présentation peut être établie par tout moyen : visite physique, message WhatsApp, courriel, appel téléphonique, fiche de bien remise en main propre, publication partagée ou tout autre support écrit ou numérique.</p>
+
+    <p style="margin-top:7px"><strong>5.3 — Étendue de l'interdiction de contournement</strong></p>
+    <p style="margin-top:3px">Le Mandant s'interdit formellement de conclure, directement ou indirectement, toute transaction portant sur un bien présenté par l'Agence, en contournant celle-ci, notamment en :</p>
+    <ol style="margin-top:4px">
+      <li>traitant directement avec le propriétaire ou son représentant ;</li>
+      <li>agissant par l'intermédiaire d'une autre agence immobilière ou d'un autre courtier ;</li>
+      <li>utilisant un membre de sa famille ou son conjoint ;</li>
+      <li>agissant par le biais d'une société, d'une entreprise ou de toute entité juridique ;</li>
+      <li>faisant intervenir un associé, un prête-nom, un mandataire ou un représentant ;</li>
+      <li>utilisant toute autre personne physique ou morale interposée.</li>
+    </ol>
+
+    <p style="margin-top:7px"><strong>5.4 — Étendue des transactions protégées</strong></p>
+    <p style="margin-top:3px">Cette protection s'applique à toute forme de transaction portant sur le bien, incluant sans s'y limiter :</p>
+    <ol style="margin-top:4px">
+      <li>la location à titre onéreux ou à titre gratuit ;</li>
+      <li>le renouvellement ou la reconduction du bail à toute échéance ;</li>
+      <li>la promesse unilatérale ou synallagmatique de vente ;</li>
+      <li>la vente définitive ;</li>
+      <li>tout transfert de propriété, d'usufruit, de nue-propriété ou de droit réel quelconque ;</li>
+      <li>toute autre opération ayant pour effet, direct ou indirect, de permettre au Mandant de jouir ou de disposer du bien.</li>
+    </ol>
+
+    <p style="margin-top:7px"><strong>5.5 — Durée de la protection</strong></p>
+    <p style="margin-top:3px">La protection prévue au présent article s'applique pendant toute la durée du Mandat et, à l'expiration de celui-ci, pour une période de <strong>24 (vingt-quatre) mois</strong> suivant la dernière présentation du bien par l'Agence. Le Mandant ne pourra invoquer l'expiration du Mandat pour se soustraire à cette obligation.</p>
+
+    <p style="margin-top:7px"><strong>5.6 — Indemnisation en cas de contournement</strong></p>
+    <p style="margin-top:3px">En cas de violation par le Mandant des dispositions du présent Article 5, et sans préjudice de tout autre recours en droit haïtien, le Mandant sera redevable envers l'Agence :</p>
+    <ol style="margin-top:4px">
+      <li>du montant intégral de la commission qui aurait été due conformément au barème de l'Article 4, calculé sur le prix ou la valeur réelle de la transaction ;</li>
+      <li>d'une indemnité forfaitaire complémentaire équivalente à <strong>50 % (cinquante pour cent)</strong> de ladite commission, à titre de réparation du préjudice commercial subi ;</li>
+      <li>du remboursement intégral des frais de justice, honoraires d'avocat et frais de recouvrement exposés par l'Agence pour faire valoir ses droits.</li>
+    </ol>
+    <p style="margin-top:4px">Ces montants sont exigibles immédiatement, sans mise en demeure préalable, dès lors que le contournement est établi.</p>
+
+    <p style="margin-top:7px"><strong>5.7 — Confidentialité des informations</strong></p>
+    <p style="margin-top:3px">Le Mandant s'engage à traiter comme strictement confidentielles toutes les informations transmises par l'Agence dans le cadre du présent Mandat — notamment l'identité des propriétaires, les prix pratiqués, les disponibilités de biens et toute autre donnée commerciale ou relationnelle — et à ne les divulguer à aucun tiers, sous peine de dommages et intérêts additionnels.</p>
+
+    <div class="nc-warn">⚠️ <strong>Note juridique :</strong> Le Mandant reconnaît expressément avoir pris connaissance des dispositions du présent Article 5, en avoir compris la portée et l'étendue, et les accepter sans réserve. Il reconnaît que ces dispositions sont la contrepartie directe et nécessaire des investissements commerciaux consentis par l'Agence et qu'elles sont conformes aux principes généraux du droit civil et commercial applicable en République d'Haïti.</div>
+  </div>
+
+  <!-- ART 6 — ENGAGEMENTS -->
+  <div class="art">
+    <div class="sec-title">Article 6 — Engagements Réciproques des Parties</div>
+    <p><strong>6.1 — Obligations de l'Agence :</strong></p>
+    <ul>
+      <li>Rechercher activement des biens correspondant aux critères définis à l'Article 2 ;</li>
+      <li>Présenter au Mandant les biens identifiés avec toutes les informations disponibles ;</li>
+      <li>Assister le Mandant dans les négociations et les démarches jusqu'à la conclusion de la transaction ;</li>
+      <li>Agir avec loyauté et dans l'intérêt du Mandant.</li>
+    </ul>
+    <p style="margin-top:6px"><strong>6.2 — Obligations du Mandant :</strong></p>
+    <ul>
+      <li>Informer l'Agence sans délai de tout contact reçu, directement ou indirectement, concernant un bien présenté par l'Agence ;</li>
+      <li>Informer l'Agence sans délai de tout accord, offre ou négociation en cours portant sur un bien présenté ;</li>
+      <li>Régler la commission due conformément à l'Article 4 dès la conclusion de la transaction ;</li>
+      <li>Respecter les obligations de confidentialité prévues à l'Article 5.7.</li>
+    </ul>
+  </div>
+
+  <!-- ART 7 — DISPOSITIONS GÉNÉRALES -->
+  <div class="art">
+    <div class="sec-title">Article 7 — Dispositions Générales</div>
+    <p><strong>7.1 — Droit applicable :</strong> Le présent contrat est régi par le droit de la République d'Haïti, notamment les dispositions du Code Civil relatives au mandat et aux obligations.</p>
+    <p style="margin-top:4px"><strong>7.2 — Juridiction compétente :</strong> Tout litige relatif à l'interprétation, à l'exécution ou à la résiliation du présent contrat sera soumis à la juridiction compétente du Tribunal de Première Instance de Port-au-Prince.</p>
+    <p style="margin-top:4px"><strong>7.3 — Preuve :</strong> La signature du présent contrat, qu'elle soit manuscrite ou électronique, vaut acceptation pleine et entière de l'ensemble des clauses. Le Mandant reconnaît en avoir reçu un exemplaire.</p>
+    <p style="margin-top:4px"><strong>7.4 — Nullité partielle :</strong> Si l'une quelconque des dispositions du présent contrat était déclarée nulle ou inapplicable, les autres dispositions demeureront pleinement en vigueur.</p>
+    <p style="margin-top:4px"><strong>7.5 — Intégralité de l'accord :</strong> Le présent contrat constitue l'intégralité de l'accord entre les parties et remplace tout échange antérieur, verbal ou écrit, portant sur le même objet.</p>
+  </div>
+
+  <!-- SIGNATURES -->
+  <div class="sig-row">
+    <div class="sig-box">
+      <div class="sig-hdr">Le Mandant — Lu et approuvé</div>
+      <div class="sig-body">
+        <div class="sig-meta">Nom : <strong id="disp-nom">________________________</strong></div>
+        <div class="sig-date-row">Fait à Port-au-Prince, le&nbsp;<input type="date" id="sdate1"></div>
+        <canvas class="sc" id="c1" width="290" height="64"></canvas>
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="sig-hint">Signez avec le doigt ou la souris</div>
+          <button class="clr" onclick="clr('c1')">Effacer</button>
+        </div>
+      </div>
+    </div>
+    <div class="sig-box">
+      <div class="sig-hdr">BLUE REAL ESTATE AGENCY</div>
+      <div class="sig-body">
+        <div class="sig-meta"><strong>Vladimir ANTOINE</strong> — Courtier Immobilier</div>
+        <div class="sig-date-row">Fait à Port-au-Prince, le&nbsp;<input type="date" id="sdate2"></div>
+        <canvas class="sc" id="c2" width="290" height="64"></canvas>
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="sig-hint">Signez avec le doigt ou la souris</div>
+          <button class="clr" onclick="clr('c2')">Effacer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTE LÉGALE -->
+  <div class="note">
+    Le présent contrat, dûment signé par les deux parties, constitue un engagement juridiquement contraignant régi par le droit de la République d'Haïti.<br>
+    Il fait foi en cas de litige. Un exemplaire est remis à chaque partie. — © BLUE REAL ESTATE AGENCY 2025
+  </div>
+
+  <!-- ACTIONS -->
+  <div class="actions">
+    <button class="btn btn-v" onclick="valider()">✓ Valider &amp; Enregistrer</button>
+    <button class="btn btn-p" onclick="window.print()">⎙ Imprimer / PDF</button>
+    <button class="btn btn-r" onclick="reinit()">✕ Réinitialiser</button>
+  </div>
+  <div class="ok" id="ok">✓ Contrat validé. Vous pouvez imprimer ou enregistrer en PDF.</div>
+
+</div>
+
+<script>
+var today = new Date().toISOString().split('T')[0];
+document.getElementById('ddate').value = today;
+document.getElementById('sdate1').value = today;
+document.getElementById('sdate2').value = today;
+
+document.getElementById('cnom').addEventListener('input', function(){
+  document.getElementById('disp-nom').textContent = this.value || '________________________';
+});
+
+function initC(id){
+  var cv = document.getElementById(id);
+  var ctx = cv.getContext('2d');
+  var draw = false;
+  var lx = 0, ly = 0;
+  function pos(e){
+    var r = cv.getBoundingClientRect();
+    var sx = cv.width / r.width;
+    var sy = cv.height / r.height;
+    if(e.touches) return { x:(e.touches[0].clientX-r.left)*sx, y:(e.touches[0].clientY-r.top)*sy };
+    return { x:(e.clientX-r.left)*sx, y:(e.clientY-r.top)*sy };
+  }
+  cv.addEventListener('mousedown', function(e){ draw=true; var p=pos(e); lx=p.x; ly=p.y; });
+  cv.addEventListener('touchstart', function(e){ e.preventDefault(); draw=true; var p=pos(e); lx=p.x; ly=p.y; }, {passive:false});
+  function move(e){
+    if(!draw) return;
+    e.preventDefault();
+    var p = pos(e);
+    ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(p.x, p.y);
+    ctx.strokeStyle='#111'; ctx.lineWidth=1.8; ctx.lineCap='round'; ctx.lineJoin='round';
+    ctx.stroke();
+    lx=p.x; ly=p.y;
+  }
+  cv.addEventListener('mousemove', move);
+  cv.addEventListener('touchmove', move, {passive:false});
+  cv.addEventListener('mouseup', function(){ draw=false; });
+  cv.addEventListener('mouseleave', function(){ draw=false; });
+  cv.addEventListener('touchend', function(){ draw=false; });
+}
+
+function clr(id){
+  var cv = document.getElementById(id);
+  cv.getContext('2d').clearRect(0,0,cv.width,cv.height);
+}
+
+function isEmpty(id){
+  var d = document.getElementById(id).getContext('2d').getImageData(0,0,290,64).data;
+  for(var i=3;i<d.length;i+=4){ if(d[i]>0) return false; }
+  return true;
+}
+
+initC('c1');
+initC('c2');
+
+function valider(){
+  var nom = document.getElementById('cnom').value.trim();
+  if(!nom){ alert('Veuillez saisir le nom du client.'); document.getElementById('cnom').focus(); return; }
+  if(isEmpty('c1') || isEmpty('c2')){ alert('Les deux signatures sont requises pour valider le contrat.'); return; }
+  var ok = document.getElementById('ok');
+  ok.style.display = 'block';
+  setTimeout(function(){ ok.style.display='none'; }, 5000);
+}
+
+function reinit(){
+  if(!confirm('Réinitialiser le formulaire ?')) return;
+  document.querySelectorAll('input[type=text],input[type=email],input[type=tel]').forEach(function(e){ e.value=''; });
+  document.querySelectorAll('input[type=checkbox]').forEach(function(e){ e.checked=false; });
+  clr('c1'); clr('c2');
+  document.getElementById('disp-nom').textContent = '________________________';
+  document.getElementById('ddate').value = today;
+  document.getElementById('sdate1').value = today;
+  document.getElementById('sdate2').value = today;
+  document.getElementById('ok').style.display = 'none';
+}
+</script>
+</body>
+</html>
